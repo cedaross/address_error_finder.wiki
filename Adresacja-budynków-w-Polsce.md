@@ -1,0 +1,2 @@
+Kwestie związane z adresacją budynków w Polsce zostały uregulowane w rozdziale 8A [Ustawy z dnia z dnia 17 maja 1989 r Prawo geodezyjne i kartograficzne](https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19890300163).
+Za nadawanie numerów porządkowych budynkom oraz prowadzenie ewidencji miejscowości, ulic i adresów (EMUiA) odpowiada gmina.
